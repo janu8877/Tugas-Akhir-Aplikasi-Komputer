@@ -1,7 +1,7 @@
 # Visualisasi Grafik 2D (Plot 2D) di EMT
 Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna, gaya garis, serta penyajian beberapa kurva dalam satu bidang.
 
-*[PDF](./Tugas_4.pdf)
+*[PDF](./tugas_4.pdf)
 
 *[NoteBook EMT](./TugasAplikom4Janu25030630047.en)
 
