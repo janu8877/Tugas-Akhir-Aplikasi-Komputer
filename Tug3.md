@@ -1,7 +1,7 @@
 # Aljabar Menggunakan EMT
 Membahas perhitungan aljabar simbolik dan numerik, penyelesaian persamaan linear maupun polinomial, serta operasi matriks dan vektor.
 
-*[PDF](./TugasAplikom3Janu25030630047.pdf)
+*[PDF](./Tugas_3.pdf)
 
 *[NoteBook EMT](./TugasAplikom3Janu25030630047.en)
 
