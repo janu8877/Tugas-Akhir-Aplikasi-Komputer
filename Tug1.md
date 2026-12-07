@@ -1,6 +1,6 @@
-# Visualisasi Grafik 2D (Plot 2D) di EMT
-Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna, gaya garis, serta penyajian beberapa kurva dalam satu bidang.
+# Pengenalan Software-software Matematika
+Mengenal macam-macam perangkat lunak matematika
 
-*[PDF](./TugasAplikom4Janu25030630047.pdf)
+*[PDF](./TugasAplikom1Janu25030630047.pdf)
 
 
