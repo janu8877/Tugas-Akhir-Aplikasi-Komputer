@@ -1,10 +1,10 @@
-# Visualisasi Grafik 2D (Plot 2D) di EMT
-Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna, gaya garis, serta penyajian beberapa kurva dalam satu bidang.
+# Visualisasi Grafik 3D (Plot 3D) di EMT
+Membahas pemodelan grafik permukaan tiga dimensi, kurva ruang, pengaturan sudut pandang, serta pencahayaan grafik 3D.
 
-*[PDF](./TugasAplikom4Janu25030630047.pdf)
+*[PDF](./TugasAplikom5Janu25030630047.pdf)
 
-*[NoteBook EMT](./TugasAplikom4Janu25030630047.en)
+*[NoteBook EMT](./TugasAplikom5Janu25030630047.en)
 
-*[LaTex](./TugasAplikom4Janu25030630047.tex)
+*[LaTex](./TugasAplikom5Janu25030630047.tex)
 
-*[MarkDown](./TugasAplikom4Janu25030630047.md)
+*[MarkDown](./TugasAplikom5Janu25030630047.md)
