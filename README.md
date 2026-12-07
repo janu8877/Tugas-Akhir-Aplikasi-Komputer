@@ -23,7 +23,7 @@ Repositori ini berisi kumpulan dokumentasi tugas mata kuliah yang dikonversi dar
 
 
 # File gambar pendukung  
-[          ](./gambar)
+[Gambar](./gambar)
 
 
 ## Struktur Folder
