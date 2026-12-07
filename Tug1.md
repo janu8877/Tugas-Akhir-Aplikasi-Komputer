@@ -3,8 +3,4 @@ Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna,
 
 *[PDF](./TugasAplikom4Janu25030630047.pdf)
 
-*[NoteBook EMT](./TugasAplikom4Janu25030630047.en)
 
-*[LaTex](./TugasAplikom4Janu25030630047.tex)
-
-*[MarkDown](./TugasAplikom4Janu25030630047.md)
