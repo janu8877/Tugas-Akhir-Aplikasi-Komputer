@@ -1,4 +1,5 @@
 # Pengenalan Software Euler Math Toolbox
+Pengenalan perangkat lunak matematika, lisensi, dan kegunaanya.
 
 *[PDF](./TugasAplikom2Janu25030630047.pdf)
 
