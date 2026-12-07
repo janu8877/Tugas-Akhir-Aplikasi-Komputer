@@ -1,7 +1,7 @@
 # Pengenalan Software Euler Math Toolbox
 Membahas pengenalan antarmuka, sintaks dasar perintah, pengelolaan notebook, serta penggunaan dasar dokumentasi matematika di EMT.
 
-*[PDF](./TugasAplikom2Janu25030630047.pdf)
+*[PDF](./Tugas_2.pdf)
 
 *[NoteBook EMT](./TugasAplikom2Janu25030630047.en)
 
