@@ -1,10 +1,10 @@
-# Visualisasi Grafik 2D (Plot 2D) di EMT
-Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna, gaya garis, serta penyajian beberapa kurva dalam satu bidang.
+# Statistika di EMT
+Membahas pengolahan data statistik deskriptif, ukuran pemusatan dan penyebaran data, distribusi peluang, serta penyajian diagram dan histogram.
 
-*[PDF](./TugasAplikom4Janu25030630047.pdf)
+*[PDF](./TugasAplikom8Janu25030630047.pdf)
 
-*[NoteBook EMT](./TugasAplikom4Janu25030630047.en)
+*[NoteBook EMT](./TugasAplikom8Janu25030630047.en)
 
-*[LaTex](./TugasAplikom4Janu25030630047.tex)
+*[LaTex](./TugasAplikom8Janu25030630047.tex)
 
-*[MarkDown](./TugasAplikom4Janu25030630047.md)
+*[MarkDown](./TugasAplikom8Janu25030630047.md)
