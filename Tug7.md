@@ -2,7 +2,7 @@
 Membahas konstruksi objek geometri bidang dan ruang, perhitungan jarak, sudut, luas, serta visualisasi bangun geometri.
 
 
-*[PDF](./TugasAplikom7Janu25030630047.pdf)
+*[PDF](./Tugas_7.pdf)
 
 *[NoteBook EMT](./TugasAplikom7Janu25030630047.en)
 
