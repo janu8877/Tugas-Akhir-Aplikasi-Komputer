@@ -1,10 +1,11 @@
-# Visualisasi Grafik 2D (Plot 2D) di EMT
-Membahas pembuatan grafik fungsi dua dimensi, pengaturan sumbu koordinat, warna, gaya garis, serta penyajian beberapa kurva dalam satu bidang.
+# Geometri di EMT
+Membahas konstruksi objek geometri bidang dan ruang, perhitungan jarak, sudut, luas, serta visualisasi bangun geometri.
 
-*[PDF](./TugasAplikom4Janu25030630047.pdf)
 
-*[NoteBook EMT](./TugasAplikom4Janu25030630047.en)
+*[PDF](./TugasAplikom7Janu25030630047.pdf)
 
-*[LaTex](./TugasAplikom4Janu25030630047.tex)
+*[NoteBook EMT](./TugasAplikom7Janu25030630047.en)
 
-*[MarkDown](./TugasAplikom4Janu25030630047.md)
+*[LaTex](./TugasAplikom7Janu25030630047.tex)
+
+*[MarkDown](./TugasAplikom7Janu25030630047.md)
