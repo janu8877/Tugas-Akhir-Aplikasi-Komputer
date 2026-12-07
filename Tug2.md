@@ -1,5 +1,5 @@
 # Pengenalan Software Euler Math Toolbox
-Pengenalan perangkat lunak matematika, lisensi, dan kegunaanya.
+Membahas pengenalan antarmuka, sintaks dasar perintah, pengelolaan notebook, serta penggunaan dasar dokumentasi matematika di EMT.
 
 *[PDF](./TugasAplikom2Janu25030630047.pdf)
 
