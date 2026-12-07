@@ -4,7 +4,7 @@
 Repositori ini berisi kumpulan dokumentasi tugas mata kuliah yang dikonversi dari Euler Math Toolbox (EMT) ke dalam format LaTeX, Markdown, dan PDF.
 
 ## Daftar Dokumen Hasil Akhir (PDF)
-* [Topik 2: Janu Aplikom 2](https://github.com/janu8877/Tugas-Akhir-Aplikasi-Komputer/tree/main/Janu_Aplikom_2)
+* [Pengenalan Software Euler Math Toolbox](./tree/main/Janu_Aplikom_2)
 * [Topik 2: Grafik Fungsi dan Geometri](./nama_file_2.pdf)
 * [Topik 3: Persamaan Diferensial](./nama_file_3.pdf)
 
