@@ -2,7 +2,7 @@
 Membahas komputasi limit, turunan (diferensial), integral tentu maupun tak tentu, serta deret matematika.
 
 
-*[PDF](./TugasAplikom6Janu25030630047.pdf)
+*[PDF](./Tugas_6.pdf)
 
 *[NoteBook EMT](./TugasAplikom6Janu25030630047.en)
 
